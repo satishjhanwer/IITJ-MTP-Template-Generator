@@ -12,10 +12,10 @@ The generator creates a **LaTeX project** under `output/` with your **metadata**
 
 Before you begin, make sure you have:
 
-1. **Python 3.10+** installed
+1. **Python 3.11+** installed
 
    ```bash
-   python --version  # Should show 3.10 or higher
+   python --version  # Should show 3.11 or higher
    ```
 
 2. **LaTeX distribution** installed

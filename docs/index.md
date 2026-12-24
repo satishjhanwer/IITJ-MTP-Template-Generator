@@ -91,7 +91,7 @@ The generator creates a complete LaTeX project with:
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.11+
 - LaTeX distribution (TeX Live, MiKTeX, or MacTeX)
 - Optional: Jinja2 and PyYAML (or use zero-dependency version)
 

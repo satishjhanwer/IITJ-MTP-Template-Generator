@@ -127,4 +127,4 @@ See `docs/input_schema.md` for the complete reference.
 
 ### CI/CD
 
-GitHub Actions (`.github/workflows/`) runs tests on Python 3.10–3.12 across Windows, macOS, and Linux on every push/PR to main. Coverage is uploaded to Codecov. A separate workflow compiles the example LaTeX output to verify template correctness.
+GitHub Actions (`.github/workflows/`) runs tests on Python 3.11–3.14 across Windows, macOS, and Linux on every push/PR to main. Coverage is uploaded to Codecov. A separate workflow compiles the example LaTeX output to verify template correctness.

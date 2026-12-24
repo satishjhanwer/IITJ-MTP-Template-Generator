@@ -5,7 +5,7 @@ Generate professional LaTeX academic reports (proposals, major projects, present
 <!-- [![GitHub Actions](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/workflows/Compile%20LaTeX/badge.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions) -->
 [![Tests](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/workflows/Run%20Tests/badge.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![LaTeX](https://img.shields.io/badge/LaTeX-TeX%20Live-green.svg)](https://www.latex-project.org/get/)
 [![Coverage](https://img.shields.io/badge/coverage-94%25-brightgreen.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions)
 [![Status](https://img.shields.io/badge/status-production--ready-success.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions)
@@ -40,7 +40,7 @@ A comprehensive, production-ready Python-based template generator for creating p
 - **66% Faster Generation**: Optimized with template caching and parallel I/O
 - **Error Handling**: Helpful error messages with suggestions and documentation links
 - **Progress Tracking**: Visual progress bars and spinners for better UX
-- **Cross-Platform**: Tested on Windows, macOS, and Linux with Python 3.10-3.12
+- **Cross-Platform**: Tested on Windows, macOS, and Linux with Python 3.11-3.14
 
 ## Supported Report Types
 
@@ -52,7 +52,7 @@ A comprehensive, production-ready Python-based template generator for creating p
 
 ### Prerequisites
 
-- Python 3.10 or higher
+- Python 3.11 or higher
 - LaTeX distribution (TeX Live, MiKTeX, or MacTeX)
 
 ### Installation
@@ -215,7 +215,7 @@ academic:
 
 ## Tech Stack
 
-- **Python 3.10+** - Core generator
+- **Python 3.11+** - Core generator
 - **Jinja2** - Template rendering
 - **PyYAML** - Configuration parsing
 - **LaTeX** - Document generation

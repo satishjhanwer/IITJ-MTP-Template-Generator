@@ -96,7 +96,7 @@ Complete this checklist to set up and deploy your Academic Report Generator repo
 - [ ] Go to Actions tab
 - [ ] Verify workflows are enabled
 - [ ] Check that "Test Generator" workflow runs successfully
-- [ ] Check that "Deploy Documentation" workflow runs successfully
+- [ ] Check that "pages build and deployment" workflow runs successfully
 
 ### 7. Create First Release
 

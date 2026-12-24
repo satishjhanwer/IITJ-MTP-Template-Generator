@@ -34,6 +34,7 @@ plugins:
   - jekyll-optional-front-matter
   - jekyll-readme-index
   - jekyll-titles-from-headings
+  - jekyll-sitemap
 
 # Relative links
 relative_links:

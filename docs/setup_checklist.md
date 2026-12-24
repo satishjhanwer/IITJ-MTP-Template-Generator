@@ -81,7 +81,7 @@ Complete this checklist to set up and deploy your Academic Report Generator repo
 - [ ] Folder: `/docs`
 - [ ] Click Save
 - [ ] Wait 1-2 minutes for deployment
-- [ ] Visit: `https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/`
+- [ ] Visit: `https://mtp.satishjhanwer.dev/`
 
 ### 5. Configure Repository Settings
 
@@ -89,7 +89,7 @@ Complete this checklist to set up and deploy your Academic Report Generator repo
 - [ ] Add topics/tags: `latex`, `academic`, `report-generator`, `python`, `thesis`, `proposal`
 - [ ] Enable Issues
 - [ ] Enable Discussions (optional)
-- [ ] Add repository website: `https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/`
+- [ ] Add repository website: `https://mtp.satishjhanwer.dev/`
 
 ### 6. GitHub Actions
 
@@ -119,7 +119,7 @@ Complete this checklist to set up and deploy your Academic Report Generator repo
   - [x] Comprehensive documentation
   
   ## Installation
-  See the [Quick Start Guide](https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/quickstart)
+  See the [Quick Start Guide](https://mtp.satishjhanwer.dev/quickstart)
   ```
 
 - [ ] Publish release
@@ -133,7 +133,7 @@ Add to README.md after the title:
 ```markdown
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/)
+[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://mtp.satishjhanwer.dev/)
 [![Test Status](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/workflows/Test%20Generator/badge.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions)
 ```
 

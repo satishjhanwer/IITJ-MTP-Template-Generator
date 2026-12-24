@@ -1,6 +1,7 @@
 theme: jekyll-theme-cayman
 title: IITJ MTP Template Generator
 description: Generate professional LaTeX academic reports with ease
+url: https://mtp.satishjhanwer.dev
 show_downloads: true
 
 # Navigation

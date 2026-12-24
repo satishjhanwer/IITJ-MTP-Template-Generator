@@ -9,7 +9,7 @@ Generate professional LaTeX academic reports (proposals, major projects, present
 [![LaTeX](https://img.shields.io/badge/LaTeX-TeX%20Live-green.svg)](https://www.latex-project.org/get/)
 [![Coverage](https://img.shields.io/badge/coverage-94%25-brightgreen.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions)
 [![Status](https://img.shields.io/badge/status-production--ready-success.svg)](https://github.com/satishjhanwer/IITJ-MTP-Template-Generator/actions)
-[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/)
+[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://mtp.satishjhanwer.dev/)
 
 A comprehensive, production-ready Python-based template generator for creating professional LaTeX academic reports for IIT Jodhpur's Major Technical Project (MTP). Supports proposal reports, major project reports, and presentation slides with automated CI/CD compilation, content extraction, and performance optimizations.
 
@@ -72,7 +72,7 @@ pip install -r scripts/requirements.txt
 
 ### Option 1: Web-based Configuration (Easiest)
 
-No command line needed! Use the **[interactive web generator](https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/web/config-generator/)** to:
+No command line needed! Use the **[interactive web generator](https://mtp.satishjhanwer.dev/web/config-generator/)** to:
 
 - Fill in your project details visually
 - Preview your `config.yaml` in real-time

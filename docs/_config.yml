@@ -28,6 +28,17 @@ github:
   repository_url: https://github.com/satishjhanwer/IITJ-MTP-Template-Generator
   is_project_page: true
 
+# Social preview image for every page
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/og-image.png
+        width: 1200
+        height: 630
+        alt: IITJ MTP Template Generator - LaTeX proposals, project reports and slides
+
 # Plugins
 plugins:
   - jekyll-relative-links

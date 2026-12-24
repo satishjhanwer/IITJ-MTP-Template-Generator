@@ -4,25 +4,6 @@ description: Generate professional LaTeX academic reports with ease
 url: https://mtp.satishjhanwer.dev
 show_downloads: true
 
-# Navigation
-nav_links:
-  - title: Home
-    url: /
-  - title: Simple guide
-    url: /beginners_guide
-  - title: Quick Start
-    url: /quickstart
-  - title: Documentation
-    url: /input-schema
-  - title: Customization
-    url: /customization
-  - title: FAQ
-    url: /faq
-  - title: CI-CD
-    url: /ci_cd
-  - title: GitHub
-    url: https://github.com/satishjhanwer/IITJ-MTP-Template-Generator
-
 # GitHub metadata
 github:
   repository_url: https://github.com/satishjhanwer/IITJ-MTP-Template-Generator
@@ -71,6 +52,7 @@ kramdown:
 
 # Exclude from processing
 exclude:
+  - setup_checklist.md
   - Gemfile
   - Gemfile.lock
   - node_modules

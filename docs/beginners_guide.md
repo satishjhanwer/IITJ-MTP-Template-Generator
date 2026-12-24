@@ -28,7 +28,7 @@ This program **does not** write your thesis or proposal for you. It **creates a 
 2. **A LaTeX system** (MiKTeX, TeX Live, MacTeX, etc.)—needed when you want to turn `.tex` files into a **PDF**.
 3. **This project’s folder**—from `git clone` or by downloading the repository as a ZIP from GitHub (ZIP means you update manually when the project releases new versions).
 
-For a step-by-step checklist, see [Setup Checklist](setup_checklist.md).
+For step-by-step installation, see the [Quick Start Guide](quickstart.md).
 
 ## Choose a path
 

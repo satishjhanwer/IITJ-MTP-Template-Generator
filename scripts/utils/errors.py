@@ -69,7 +69,7 @@ def config_file_not_found(path: str) -> ConfigurationError:
             "Try using an absolute path instead of relative",
             "Run in interactive mode: python scripts/generate.py",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/input-schema",  # noqa: E501
+        doc_link="https://mtp.satishjhanwer.dev/input-schema",
     )
 
 
@@ -83,7 +83,7 @@ def invalid_yaml_syntax(path: str, error: str) -> ConfigurationError:
             "Validate your YAML at https://www.yamllint.com/",
             "Compare with example configs in examples/ directory",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/quickstart",  # noqa: E501
+        doc_link="https://mtp.satishjhanwer.dev/quickstart",
     )
 
 
@@ -96,7 +96,7 @@ def missing_required_field(field: str, section: str) -> ValidationError:
             "Check the example configs in examples/ directory",
             "Refer to the input schema documentation for required fields",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/input-schema",  # noqa: E501
+        doc_link="https://mtp.satishjhanwer.dev/input-schema",
     )
 
 
@@ -109,7 +109,7 @@ def invalid_project_type(provided: str) -> ValidationError:
             "Check your config file's 'project.type' field",
             "Use interactive mode to select the correct type",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/quickstart",  # noqa: E501
+        doc_link="https://mtp.satishjhanwer.dev/quickstart",
     )
 
 
@@ -123,7 +123,7 @@ def template_not_found(template_type: str, path: str) -> TemplateError:
             "Verify the repository is complete (not corrupted)",
             "Try re-cloning the repository",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/",
+        doc_link="https://mtp.satishjhanwer.dev/",
     )
 
 
@@ -149,7 +149,7 @@ def latex_compilation_failed(error: str) -> GeneratorError:
             "Verify all required LaTeX packages are installed",
             "Try compiling manually to see the full error output",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/faq",
+        doc_link="https://mtp.satishjhanwer.dev/faq",
     )
 
 
@@ -163,5 +163,5 @@ def content_extraction_failed(report_path: str, error: str) -> GeneratorError:
             "Ensure the report uses standard section names",
             "Try generating without extraction (set extract_from_report: false)",
         ],
-        doc_link="https://satishjhanwer.github.io/IITJ-MTP-Template-Generator/content-extraction",  # noqa: E501
+        doc_link="https://mtp.satishjhanwer.dev/content_extraction",
     )

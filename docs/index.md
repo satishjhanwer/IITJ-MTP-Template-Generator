@@ -4,7 +4,7 @@ Generate professional LaTeX academic reports with ease
 
 <div style="margin-bottom: 20px;">
   <a href="beginners_guide" style="display: inline-block; padding: 10px 16px; background-color: #0969da; color: white; text-decoration: none; border-radius: 6px; font-weight: 500; margin-right: 10px;">Simple guide (beginners)</a>
-  <a href="quickstart" style="display: inline-block; padding: 10px 16px; background-color: #058e3f; color: white; text-decoration: none; border-radius: 6px; font-weight: 500; margin-right: 10px;">Quick Start</a>
+  <a href="quickstart" style="display: inline-block; padding: 10px 16px; background-color: #0f7a43; color: white; text-decoration: none; border-radius: 6px; font-weight: 500; margin-right: 10px;">Quick Start</a>
   <a href="https://github.com/satishjhanwer/IITJ-MTP-Template-Generator" style="display: inline-block; padding: 10px 16px; background-color: #6e40aa; color: white; text-decoration: none; border-radius: 6px; font-weight: 500;">View on GitHub</a>
 </div>
 
@@ -20,11 +20,11 @@ A Python-based tool that builds a **structured LaTeX project** from simple confi
 
 ## Key Features
 
-- [x] **Easy to Use** - Interactive CLI or YAML configuration  
-- [x] **Professional Templates** - IEEE-style formatting  
-- [x] **Fully Customizable** - Modify templates to match your needs  
-- [x] **Well Documented** - Comprehensive guides and examples  
-- [x] **Zero Dependencies Option** - Works without pip  
+- **Easy to Use** - Interactive CLI or YAML configuration  
+- **Professional Templates** - IEEE-style formatting  
+- **Fully Customizable** - Modify templates to match your needs  
+- **Well Documented** - Comprehensive guides and examples  
+- **Zero Dependencies Option** - Works without pip  
 
 ## Quick Example
 

@@ -163,10 +163,10 @@ According to WHO, over 1 billion people live with some form of disability...
 
 ### What Works Well
 
-- [x] Standard LaTeX section structures  
-- [x] Itemize/enumerate lists  
-- [x] Simple text paragraphs  
-- [x] Common LaTeX commands  
+- Standard LaTeX section structures  
+- Itemize/enumerate lists  
+- Simple text paragraphs  
+- Common LaTeX commands  
 
 ### What May Need Manual Review
 
